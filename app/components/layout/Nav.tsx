@@ -1,5 +1,6 @@
 import { AnimatePresence, motion } from "framer-motion";
 import { useEffect, useRef, useState } from "react";
+import { useBodyScrollLock } from "../../hooks/useBodyScrollLock";
 import { useFocusTrap } from "../../hooks/useFocusTrap";
 import { GitHubIcon } from "../icons";
 
@@ -32,11 +33,7 @@ export function Nav({ currentSection, onNavigate }: NavProps) {
 		return () => window.removeEventListener("scroll", handleScroll);
 	}, []);
 
-	// Prevent body scroll while menu is open
-	useEffect(() => {
-		document.body.style.overflow = menuOpen ? "hidden" : "";
-		return () => { document.body.style.overflow = ""; };
-	}, [menuOpen]);
+	useBodyScrollLock(menuOpen);
 
 	function handleNavLink(id: string) {
 		scrollTo(id);

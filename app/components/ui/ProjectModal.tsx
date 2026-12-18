@@ -1,6 +1,7 @@
 import { AnimatePresence, motion } from "framer-motion";
 import { useEffect, useRef } from "react";
 import type { Project } from "../../content/projects";
+import { useBodyScrollLock } from "../../hooks/useBodyScrollLock";
 import { useFocusTrap } from "../../hooks/useFocusTrap";
 import { CloseIcon, ExternalLinkIcon, GitHubIcon } from "../icons";
 import { Badge } from "./Badge";
@@ -35,10 +36,7 @@ export function ProjectModal({ project, onClose }: ProjectModalProps) {
 		return () => window.removeEventListener("keydown", handleKeyDown);
 	}, [project, onClose]);
 
-	useEffect(() => {
-		document.body.style.overflow = project ? "hidden" : "";
-		return () => { document.body.style.overflow = ""; };
-	}, [project]);
+	useBodyScrollLock(!!project);
 
 	return (
 		<AnimatePresence>
