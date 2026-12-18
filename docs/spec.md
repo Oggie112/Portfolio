@@ -1,5 +1,14 @@
 # Portfolio — Design & Technical Spec
 
+> **Historical document.** This is the original pre-build spec. The vision, palette and animation conventions still apply, but these planned parts were dropped:
+>
+> - **Routing:** single route `routes/home.tsx`. There is no `projects.$slug.tsx`; project details open in `ProjectModal`.
+> - **Contact:** a mailto link and social links. There is no form, Zod, Resend or `lib/` folder, and no environment variables.
+> - **Layout:** no Footer, and no `components/icons/` folder.
+> - **Section colours:** the live values are in `SECTION_COLORS` (`app/hooks/useSectionBackground.ts`), not the `--color-section-*` tokens below.
+>
+> See the [MVP roadmap](roadmaps/mvp.md) for current status.
+
 ## Vision
 
 Dark, organic, nature-grounded developer portfolio. Deep forest backgrounds, white typography, greens that shift subtly between sections like moving through a woodland at different depths. Stone/slate grays anchor the neutral elements. Nothing techy or neon — moss, fern, aged wood.
