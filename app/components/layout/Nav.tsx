@@ -1,6 +1,7 @@
 import { AnimatePresence, motion } from "framer-motion";
 import { useEffect, useRef, useState } from "react";
 import { useBodyScrollLock } from "../../hooks/useBodyScrollLock";
+import { scrollToSection } from "../../lib/scroll";
 import { useFocusTrap } from "../../hooks/useFocusTrap";
 import { GitHubIcon } from "../icons";
 
@@ -15,10 +16,6 @@ const NAV_LINKS = [
 	{ id: "skills", label: "Skills" },
 	{ id: "contact", label: "Contact" },
 ];
-
-function scrollTo(id: string) {
-	document.getElementById(id)?.scrollIntoView({ behavior: "smooth" });
-}
 
 export function Nav({ currentSection, onNavigate }: NavProps) {
 	const [scrolled, setScrolled] = useState(false);
@@ -36,7 +33,7 @@ export function Nav({ currentSection, onNavigate }: NavProps) {
 	useBodyScrollLock(menuOpen);
 
 	function handleNavLink(id: string) {
-		scrollTo(id);
+		scrollToSection(id);
 		setMenuOpen(false);
 		onNavigate?.();
 	}
@@ -72,7 +69,7 @@ export function Nav({ currentSection, onNavigate }: NavProps) {
 								<a
 									key={id}
 									href={`#${id}`}
-									onClick={(e) => { e.preventDefault(); scrollTo(id); onNavigate?.(); }}
+									onClick={(e) => { e.preventDefault(); scrollToSection(id); onNavigate?.(); }}
 									className={`relative text-sm transition-colors duration-200 pb-1 ${
 										isActive
 											? "text-[var(--color-text-accent)]"

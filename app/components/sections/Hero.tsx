@@ -1,9 +1,6 @@
+import { scrollToSection } from "../../lib/scroll";
 import { Button } from "../ui/Button";
 import { SectionWrapper } from "../ui/SectionWrapper";
-
-function scrollTo(id: string) {
-	document.getElementById(id)?.scrollIntoView({ behavior: "smooth" });
-}
 
 export function Hero() {
 	return (
@@ -22,14 +19,14 @@ export function Hero() {
 					<Button
 						href="#projects"
 						variant="primary"
-						onClick={(e) => { e.preventDefault(); scrollTo("projects"); }}
+						onClick={(e) => { e.preventDefault(); scrollToSection("projects"); }}
 					>
 						View my work
 					</Button>
 					<Button
 						href="#contact"
 						variant="ghost"
-						onClick={(e) => { e.preventDefault(); scrollTo("contact"); }}
+						onClick={(e) => { e.preventDefault(); scrollToSection("contact"); }}
 					>
 						Get in touch
 					</Button>
