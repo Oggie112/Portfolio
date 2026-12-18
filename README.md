@@ -1,87 +1,46 @@
-# Welcome to React Router!
+# Portfolio
 
-A modern, production-ready template for building full-stack React applications using React Router.
+David Ogden's developer portfolio: a single-page site with a dark, forest-toned design. The background colour shifts as you scroll between sections.
 
-[![Open in StackBlitz](https://developer.stackblitz.com/img/open_in_stackblitz.svg)](https://stackblitz.com/github/remix-run/react-router-templates/tree/main/default)
+Live at [david-ogden.vercel.app](https://david-ogden.vercel.app).
 
-## Features
+## Stack
 
-- 🚀 Server-side rendering
-- ⚡️ Hot Module Replacement (HMR)
-- 📦 Asset bundling and optimization
-- 🔄 Data loading and mutations
-- 🔒 TypeScript by default
-- 🎉 TailwindCSS for styling
-- 📖 [React Router docs](https://reactrouter.com/)
+- React 19 + React Router v7 (framework mode, SPA: `ssr: false`)
+- TypeScript (strict)
+- Tailwind CSS v4
+- Framer Motion
+- Vite
+- Deployed on Vercel
 
-## Getting Started
-
-### Installation
-
-Install the dependencies:
+## Getting started
 
 ```bash
 npm install
+npm run dev        # dev server with HMR at http://localhost:5173
+npm run typecheck  # generate route types and run tsc
+npm run build      # static output in build/client
 ```
 
-### Development
+## Editing content
 
-Start the development server with HMR:
+Projects and skills live in typed TypeScript files. You don't need a CMS:
 
-```bash
-npm run dev
-```
+- `app/content/projects.ts`
+- `app/content/skills.ts`
 
-Your application will be available at `http://localhost:5173`.
+## Adding a section
 
-## Building for Production
-
-Create a production build:
-
-```bash
-npm run build
-```
+1. Wrap the section in `SectionWrapper` with a unique `id`. This sets the `data-section` attribute that the scroll observer watches.
+2. Add a background colour for that `id` to `SECTION_COLORS` in `app/hooks/useSectionBackground.ts`.
+3. If the section should appear in the nav, add it to `NAV_LINKS` in `app/components/layout/Nav.tsx`.
 
 ## Deployment
 
-### Docker Deployment
+Vercel serves `build/client`, and `vercel.json` rewrites every path to `index.html`. No environment variables are needed.
 
-To build and run using Docker:
+## Documentation
 
-```bash
-docker build -t my-app .
-
-# Run the container
-docker run -p 3000:3000 my-app
-```
-
-The containerized application can be deployed to any platform that supports Docker, including:
-
-- AWS ECS
-- Google Cloud Run
-- Azure Container Apps
-- Digital Ocean App Platform
-- Fly.io
-- Railway
-
-### DIY Deployment
-
-If you're familiar with deploying Node applications, the built-in app server is production-ready.
-
-Make sure to deploy the output of `npm run build`
-
-```
-├── package.json
-├── package-lock.json (or pnpm-lock.yaml, or bun.lockb)
-├── build/
-│   ├── client/    # Static assets
-│   └── server/    # Server-side code
-```
-
-## Styling
-
-This template comes with [Tailwind CSS](https://tailwindcss.com/) already configured for a simple default starting experience. You can use whatever CSS framework you prefer.
-
----
-
-Built with ❤️ using React Router.
+- [MVP roadmap](docs/roadmaps/mvp.md): current status and remaining work
+- [Architecture decisions](docs/adrs/)
+- [Original design spec](docs/spec.md): partly historical, see the note at the top
