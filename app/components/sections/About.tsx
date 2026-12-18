@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { SectionHeading } from "../ui/SectionHeading";
 import { SectionWrapper } from "../ui/SectionWrapper";
 
 export function About() {
@@ -8,12 +9,7 @@ export function About() {
 		<SectionWrapper id="about">
 			<div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
 				<div>
-					<p className="text-[var(--color-text-muted)] text-sm font-mono mb-4 tracking-widest uppercase">
-						About
-					</p>
-					<h2 className="text-[var(--color-text-primary)] text-4xl font-semibold mb-6 leading-tight">
-						Who am I?
-					</h2>
+					<SectionHeading eyebrow="About" title="Who am I?" titleClassName="mb-6" />
 					<div className="space-y-4 text-[var(--color-text-secondary)] text-base leading-relaxed">
 						<p>
 						Before writing code professionally, I worked as a Legal Ombudsman. Navigating high-stakes, client-facing casework where getting the details right actually mattered.

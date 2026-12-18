@@ -5,7 +5,7 @@
 > - **Routing:** single route `routes/home.tsx`. There is no `projects.$slug.tsx`; project details open in `ProjectModal`.
 > - **Contact:** a mailto link and social links. There is no form, Zod, Resend or `lib/` folder, and no environment variables.
 > - **Layout:** no Footer, and no `components/icons/` folder.
-> - **Section colours:** the live values are in `SECTION_COLORS` (`app/hooks/useSectionBackground.ts`), not the `--color-section-*` tokens below.
+> - **Section colours:** the live values are in `SECTION_COLORS` (`app/hooks/useSectionBackground.ts`). The `--color-section-*` tokens below were never used and have been removed from `app.css`.
 >
 > See the [MVP roadmap](roadmaps/mvp.md) for current status.
 

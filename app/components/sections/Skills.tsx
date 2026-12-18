@@ -1,5 +1,6 @@
 import { skills, type Skill } from "../../content/skills";
 import { Badge } from "../ui/Badge";
+import { SectionHeading } from "../ui/SectionHeading";
 import { SectionWrapper } from "../ui/SectionWrapper";
 
 const CATEGORY_ORDER: Skill["category"][] = [
@@ -21,12 +22,7 @@ export function Skills() {
 
 	return (
 		<SectionWrapper id="skills">
-			<p className="text-[var(--color-text-muted)] text-sm font-mono mb-4 tracking-widest uppercase">
-				Skills
-			</p>
-			<h2 className="text-[var(--color-text-primary)] text-4xl font-semibold mb-12 leading-tight">
-				What I work with
-			</h2>
+			<SectionHeading eyebrow="Skills" title="What I work with" />
 
 			<div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10">
 				{Object.entries(grouped).map(([category, items]) => (

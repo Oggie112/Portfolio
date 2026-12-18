@@ -9,6 +9,15 @@ export const SECTION_COLORS: Record<string, string> = {
 };
 
 /**
+ * Shape of the outlet context provided by root.tsx.
+ * Routes read the current section with `useOutletContext<SectionOutletContext>()`
+ * rather than calling `useSectionBackground` again.
+ */
+export interface SectionOutletContext {
+	currentSection: string;
+}
+
+/**
  * Hook to detect which section is currently in view.
  * Returns the current section ID so BackdropAnimator can animate to that colour.
  *

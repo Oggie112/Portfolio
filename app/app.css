@@ -13,13 +13,6 @@
   --color-bg-raised: #243526;
   --color-bg-stone: #2e3630;
 
-  /* Section-specific backgrounds (scroll animation targets) */
-  --color-section-hero: #111a12;
-  --color-section-about: #0f1a10;
-  --color-section-projects: #141f14;
-  --color-section-skills: #181f18;
-  --color-section-contact: #1a1f1a;
-
   /* Green accent ramp */
   --color-green-moss: #3a6b3c;
   --color-green-fern: #4e8c50;

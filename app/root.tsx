@@ -9,7 +9,10 @@ import {
 
 import type { Route } from "./+types/root";
 import { BackdropAnimator } from "./components/BackdropAnimator";
-import { useSectionBackground } from "./hooks/useSectionBackground";
+import {
+  useSectionBackground,
+  type SectionOutletContext,
+} from "./hooks/useSectionBackground";
 import "./app.css";
 
 const faviconSvg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
@@ -58,7 +61,7 @@ export default function App() {
   return (
     <>
       <BackdropAnimator currentSection={currentSection} />
-      <Outlet />
+      <Outlet context={{ currentSection } satisfies SectionOutletContext} />
     </>
   );
 }
