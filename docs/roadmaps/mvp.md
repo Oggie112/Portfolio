@@ -74,7 +74,7 @@ A polished, nature-themed developer portfolio that showcases work through smooth
 
 ### To Do <a name="m4-todo"></a>
 
-- [ ] `4LR.4` Cross-browser testing
+- [ ] `4LR.4` Cross-browser testing — include iOS Safari body scroll lock: `overflow: hidden` on `body` doesn't fully stop touch scrolling behind the modal or mobile menu (`useBodyScrollLock`)
 
 ### Blocked <a name="m4-blocked"></a>
 
@@ -84,7 +84,24 @@ A polished, nature-themed developer portfolio that showcases work through smooth
 - [x] `4LR.2` Environment variables — no secrets required; task closed
 - [x] `4LR.6` SEO — OG tags, Twitter card, SVG favicon (DO initials) added
 - [x] `4LR.5` Accessibility audit — dialog ARIA, focus management, nav landmarks, decorative SVG aria-hidden, anchor links, Button focus ring offset
-- [x] `4LR.3` Bundle analysis — removed unused deps (resend, zod, isbot, @react-router/node, @react-router/serve); remaining deps are lean
+- [x] `4LR.3` Bundle analysis — removed unused deps (resend, zod, @react-router/serve); `isbot` and `@react-router/node` were later restored to fix the Vercel build (`24d8ad1`)
+
+---
+
+## M5 — Maintenance <a name="m5"></a>
+
+### In Progress <a name="m5-doing"></a>
+
+### To Do <a name="m5-todo"></a>
+
+- [ ] `5MT.3` Fix copy typos — "promotingclear" (About), "best reached my email" (Contact), "assisit" and "PostgeSql" (`content/projects.ts`)
+
+### Blocked <a name="m5-blocked"></a>
+
+### Completed <a name="m5-done"></a>
+
+- [x] `5MT.1` Housekeeping (PR #1) — fixed placeholder GitHub URL in Nav, removed `app/welcome/` scaffold, removed Docker setup and broken `start` script, replaced template README, marked `docs/spec.md` as historical
+- [x] `5MT.2` Remove duplicate code (PR #2) — shared `components/icons`, `SectionHeading`, `scrollToSection` helper; section state passed via outlet context instead of a second `useSectionBackground` call; `useBodyScrollLock` with lock counter (fixes page scrolling behind modal after closing mobile menu); removed unused `--color-section-*` CSS variables
 
 ---
 
@@ -107,6 +124,10 @@ A polished, nature-themed developer portfolio that showcases work through smooth
 graph LR
   subgraph M4["M4 — Launch Ready"]
     4LR.4["4LR.4\nCross-browser"]:::open
+  end
+
+  subgraph M5["M5 — Maintenance"]
+    5MT.3["5MT.3\nCopy typos"]:::open
   end
 
   classDef blocked fill:#f9f,stroke:#c0c,color:#000
