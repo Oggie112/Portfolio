@@ -1,5 +1,6 @@
 import { GitHubIcon, LinkedInIcon, MailIcon } from "../icons";
 import { Button } from "../ui/Button";
+import { SectionHeading } from "../ui/SectionHeading";
 import { SectionWrapper } from "../ui/SectionWrapper";
 
 const links = [
@@ -21,12 +22,7 @@ export function Contact() {
 	return (
 		<SectionWrapper id="contact">
 			<div className="max-w-xl">
-				<p className="text-[var(--color-text-muted)] text-sm font-mono mb-4 tracking-widest uppercase">
-					Contact
-				</p>
-				<h2 className="text-[var(--color-text-primary)] text-4xl font-semibold mb-4 leading-tight">
-					Get in touch
-				</h2>
+				<SectionHeading eyebrow="Contact" title="Get in touch" titleClassName="mb-4" />
 				<p className="text-[var(--color-text-secondary)] text-base leading-relaxed mb-10">
 					I'm best reached my email, but feel free to connect with me on GitHub or LinkedIn as well.
 				</p>

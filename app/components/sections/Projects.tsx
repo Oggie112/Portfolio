@@ -3,6 +3,7 @@ import { projects } from "../../content/projects";
 import { Badge } from "../ui/Badge";
 import { Card } from "../ui/Card";
 import { ProjectModal } from "../ui/ProjectModal";
+import { SectionHeading } from "../ui/SectionHeading";
 import { SectionWrapper } from "../ui/SectionWrapper";
 import { ExternalLinkIcon, GitHubIcon } from "../icons";
 
@@ -80,12 +81,7 @@ export function Projects({ selectedProject, onOpen, onClose }: ProjectsProps) {
 
 	return (
 		<SectionWrapper id="projects">
-			<p className="text-[var(--color-text-muted)] text-sm font-mono mb-4 tracking-widest uppercase">
-				My Work
-			</p>
-			<h2 className="text-[var(--color-text-primary)] text-4xl font-semibold mb-12 leading-tight">
-				The goods...
-			</h2>
+			<SectionHeading eyebrow="My Work" title="The goods..." />
 
 			{featured.length > 0 && (
 				<div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
