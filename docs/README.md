@@ -1,12 +1,13 @@
 # Portfolio
 
-A portfolio website to show of my work as developer
+A portfolio website to show off my work as a developer.
 
 ## Getting Started
 
-> Add setup instructions once the project is initialized.
+See the [project README](../README.md) for setup and commands.
 
 ## Documentation
 
 - [MVP Roadmap](roadmaps/mvp.md)
 - [Architecture Decisions](adrs/)
+- [Design Spec](spec.md) (historical)

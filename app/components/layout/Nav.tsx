@@ -105,7 +105,7 @@ export function Nav({ currentSection, onNavigate }: NavProps) {
 						})}
 
 						<a
-							href="https://github.com/yourusername"
+							href="https://github.com/Oggie112"
 							target="_blank"
 							rel="noopener noreferrer"
 							aria-label="GitHub profile"
@@ -177,7 +177,7 @@ export function Nav({ currentSection, onNavigate }: NavProps) {
 
 						<div className="pb-10">
 							<a
-								href="https://github.com/yourusername"
+								href="https://github.com/Oggie112"
 								target="_blank"
 								rel="noopener noreferrer"
 								className="flex items-center gap-3 text-[var(--color-text-secondary)] hover:text-[var(--color-text-primary)] transition-colors duration-200"
