@@ -24,7 +24,7 @@ export function Contact() {
 			<div className="max-w-xl">
 				<SectionHeading eyebrow="Contact" title="Get in touch" titleClassName="mb-4" />
 				<p className="text-[var(--color-text-secondary)] text-base leading-relaxed mb-10">
-					I'm best reached my email, but feel free to connect with me on GitHub or LinkedIn as well.
+					I'm best reached by email, but feel free to connect with me on GitHub or LinkedIn as well.
 				</p>
 
 				<Button href="mailto:davidogden112@gmail.com" variant="sage" className="gap-3 mb-12">
