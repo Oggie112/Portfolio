@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { useOutletContext } from "react-router";
 import type { Route } from "./+types/home";
 import { Nav } from "../components/layout/Nav";
 import { About } from "../components/sections/About";
@@ -6,7 +7,7 @@ import { Contact } from "../components/sections/Contact";
 import { Hero } from "../components/sections/Hero";
 import { Projects } from "../components/sections/Projects";
 import { Skills } from "../components/sections/Skills";
-import { useSectionBackground } from "../hooks/useSectionBackground";
+import type { SectionOutletContext } from "../hooks/useSectionBackground";
 import type { Project } from "../content/projects";
 
 const SITE_URL = "https://david-ogden.vercel.app";
@@ -33,7 +34,7 @@ export function meta({}: Route.MetaArgs) {
 }
 
 export default function Home() {
-	const currentSection = useSectionBackground();
+	const { currentSection } = useOutletContext<SectionOutletContext>();
 	const [selectedProject, setSelectedProject] = useState<Project | null>(null);
 
 	return (
