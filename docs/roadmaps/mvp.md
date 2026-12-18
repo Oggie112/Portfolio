@@ -94,14 +94,13 @@ A polished, nature-themed developer portfolio that showcases work through smooth
 
 ### To Do <a name="m5-todo"></a>
 
-- [ ] `5MT.3` Fix copy typos — "promotingclear" (About), "best reached my email" (Contact), "assisit" and "PostgeSql" (`content/projects.ts`)
-
 ### Blocked <a name="m5-blocked"></a>
 
 ### Completed <a name="m5-done"></a>
 
 - [x] `5MT.1` Housekeeping (PR #1) — fixed placeholder GitHub URL in Nav, removed `app/welcome/` scaffold, removed Docker setup and broken `start` script, replaced template README, marked `docs/spec.md` as historical
 - [x] `5MT.2` Remove duplicate code (PR #2) — shared `components/icons`, `SectionHeading`, `scrollToSection` helper; section state passed via outlet context instead of a second `useSectionBackground` call; `useBodyScrollLock` with lock counter (fixes page scrolling behind modal after closing mobile menu); removed unused `--color-section-*` CSS variables
+- [x] `5MT.3` Fix copy typos — "promotingclear" (About), "best reached my email" (Contact), "assisit" and "PostgeSql" (`content/projects.ts`); also corrected swapped tags between ALAN and Storymaker
 
 ---
 
@@ -124,10 +123,6 @@ A polished, nature-themed developer portfolio that showcases work through smooth
 graph LR
   subgraph M4["M4 — Launch Ready"]
     4LR.4["4LR.4\nCross-browser"]:::open
-  end
-
-  subgraph M5["M5 — Maintenance"]
-    5MT.3["5MT.3\nCopy typos"]:::open
   end
 
   classDef blocked fill:#f9f,stroke:#c0c,color:#000
